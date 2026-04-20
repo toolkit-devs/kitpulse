@@ -1,0 +1,18 @@
+{
+  "name": "@kit-pulse/ai-core",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "openai": "^4.85.4"
+  },
+  "devDependencies": {
+    "@kit-pulse/shared": "workspace:*",
+    "typescript": "^5.7.3"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "kit-pulse",
+  "private": true,
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "db:generate": "pnpm --filter @kit-pulse/database generate",
+    "db:push": "pnpm --filter @kit-pulse/database push",
+    "db:migrate": "pnpm --filter @kit-pulse/database migrate",
+    "db:studio": "pnpm --filter @kit-pulse/database studio"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "turbo": "^2.8.11"
+  }
+}
